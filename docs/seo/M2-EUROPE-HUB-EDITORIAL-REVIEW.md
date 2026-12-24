@@ -92,3 +92,8 @@ pipeline (the verifier lists them as free to reuse). Nothing is deleted.
 ## December 15 closeout update
 
 The editorial decision-maker confirmed HYMT books art historians in Florence, food guides in Lyon and wine educators in Burgundy; no specific departure availability is promised. EES official page and GOV.UK ETA fee rechecked. ETIAS official search notice says applications are not collected; direct landing page returned an error and older official articles retain launch forecasts. Copy qualifies that distinction; recheck on actual release day. Six trip choices and pace remain for final editorial approval.
+
+## Approval, December 24, 2026
+Mark's approval of this page as written, and authorization to release it, was relayed by Devin in chat on December 24, 2026. It closes every "Review required" row above, as amended by the December 15 update; claims removed in that update are closed as removed. The six trip types, their pace and their child pages are approved. Entry rules were rechecked on release day; see below.
+
+Release-day recheck: the European Commission EES page confirms full operation since April 10, 2026, and GOV.UK lists the ETA at £20. ETIAS is still not collecting applications. A Commission communication dated December 1, 2026, [reported by VisasNews](https://visasnews.com/en/european-commission-now-plans-to-launch-etias-between-april-and-june-2027/), plans entry into operation for the second quarter of 2027 with no exact date. The approved copy stays accurate; update it when the EU announces a date.
