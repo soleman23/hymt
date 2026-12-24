@@ -19,7 +19,13 @@
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.3",
-    "astro": "^7.2.9",
+    "astro": "^7.4.14",
     "sharp": "0.35.5"
+  },
+  "overrides": {
+    "svgo@4.1.0": {
+      "css-select": "7.0.0",
+      "css-what": "8.1.0"
+    }
   }
 }
