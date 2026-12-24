@@ -5,6 +5,8 @@ on:
     paths:
       - 'agent-mcp/**'
       - 'tools/verify-mcp-live.mjs'
+      - 'tools/live-check.mjs'
+      - '.github/live-probe.sh'
       - '.github/workflows/mcp-production-live.yml'
       - 'public/.well-known/**'
       - 'public/.htaccess'
@@ -23,7 +25,21 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    outputs:
+      retry: ${{ steps.check.outputs.retry }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24.16.0
+      - id: check
+        run: bash .github/live-probe.sh tools/verify-mcp-live.mjs --retry ${{ github.event_name != 'pull_request' && '--site' || '' }}
   verify:
+    needs: probe
+    if: needs.probe.outputs.retry == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -31,9 +47,5 @@ jobs:
       - uses: actions/setup-node@v5
         with:
           node-version: 24.16.0
-      - name: Verify deployed Render MCP service
-        if: github.event_name == 'pull_request'
-        run: node tools/verify-mcp-live.mjs
-      - name: Verify MCP service and canonical website discovery
-        if: github.event_name != 'pull_request'
-        run: node tools/verify-mcp-live.mjs --retry --site
+      - name: Repeat full verification on a fresh runner
+        run: node tools/verify-mcp-live.mjs --retry ${{ github.event_name != 'pull_request' && '--site' || '' }}

@@ -4699,6 +4699,52 @@ t("crawlers/verdict: ...and says the origin is degrading for everything",
   }
 }
 
+/* Live checks must distinguish network failures from bad endpoint responses.
+   The fake fetch and clock keep these fixtures offline, including in CI. */
+{
+  const { readLive, runPhase, liveExitCode } = await import("./live-check.mjs");
+  const original = globalThis.fetch;
+  const url = "https://example.invalid/healthz";
+  async function exercise(events, retry = true) {
+    const messages = [], waits = [];
+    let calls = 0;
+    globalThis.fetch = async () => {
+      const event = events[calls++];
+      if (typeof event === "number") return new Response("{}", { status: event });
+      throw new TypeError("fetch failed", { cause: Object.assign(new Error(), { code: event }) });
+    };
+    try {
+      await runPhase("fixture", async () => {
+        const { response } = await readLive(url, {}, 1000);
+        if (response.status !== 200) throw new Error("bad contract");
+      }, retry, ms => waits.push(ms), message => messages.push(message));
+      return { calls, waits, messages, exit: 0 };
+    } catch (error) {
+      return { calls, waits, messages, exit: liveExitCode(error) };
+    }
+  }
+  try {
+    const recovered = await exercise(["UND_ERR_CONNECT_TIMEOUT", "ECONNRESET", 200]);
+    t("live: transient recovery", recovered.exit, 0);
+    t("live: bounded backoff", recovered.waits.join(","), "5000,15000");
+    t("live: diagnostic names endpoint", recovered.messages[0].includes(url), true);
+    t("live: diagnostic names cause", recovered.messages[0].includes("UND_ERR_CONNECT_TIMEOUT"), true);
+    const offline = await exercise(Array(3).fill("ETIMEDOUT"));
+    t("live: persistent network failure remains nonzero", offline.exit, 75);
+    t("live: stops after three attempts", offline.calls, 3);
+    t("live: no retry unless requested", (await exercise(["ECONNRESET", 200], false)).calls, 1);
+    t("live: persistent 503 cannot request fresh runner", (await exercise([503, 503, 503])).exit, 1);
+    t("live: mixed outage cannot request fresh runner", (await exercise([502, "EPIPE", "EPIPE"])).exit, 1);
+    for (const event of [404, "CERT_HAS_EXPIRED", "UNKNOWN"]) {
+      const failure = await exercise([event, 200]);
+      t("live: " + event + " fails immediately", failure.calls, 1);
+      t("live: " + event + " fails closed", failure.exit, 1);
+    }
+  } finally {
+    globalThis.fetch = original;
+  }
+}
+
 /* ── report ── */
 for (const s of skips) console.log(`  --  skipped ${s}`);
 if (failures.length) {

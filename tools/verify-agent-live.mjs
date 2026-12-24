@@ -1,19 +1,16 @@
 // Safe, read-only production verification. No form submissions.
 import assert from "node:assert/strict";
-import { setTimeout as delay } from "node:timers/promises";
+import { readLive, runPhase, liveExitCode } from "./live-check.mjs";
 
 const ROOT = "https://www.hymtravel.com";
 const retry = process.argv.includes("--retry");
-const attempts = retry ? 20 : 1;
 const required = ["GPTBot", "ClaudeBot", "Google-Extended", "Applebot-Extended"];
 
 async function read(path, accept = "text/html") {
-  const response = await fetch(ROOT + path, {
+  return readLive(ROOT + path, {
     headers: { Accept: accept },
     redirect: "follow",
-    signal: AbortSignal.timeout(12000),
-  });
-  return { response, body: await response.text() };
+  }, 12000);
 }
 async function verify() {
   const robots = await read("/robots.txt", "text/plain");
@@ -64,14 +61,10 @@ async function verify() {
   }
 }
 
-for (let i = 1; i <= attempts; i++) {
-  try {
-    await verify();
-    console.log("ok production agent surfaces, CDN negotiation, headers, robots and assets");
-    process.exit(0);
-  } catch (error) {
-    console.error("agent-live attempt " + i + "/" + attempts + ":", error.message);
-    if (i === attempts) process.exit(1);
-    await delay(45000);
-  }
+try {
+  await runPhase("agent website", verify, retry);
+  console.log("ok production agent surfaces, CDN negotiation, headers, robots and assets");
+} catch (error) {
+  console.error(error);
+  process.exitCode = liveExitCode(error);
 }
