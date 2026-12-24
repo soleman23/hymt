@@ -2568,9 +2568,11 @@ if (await access(dist, constants.R_OK).then(() => true, () => false)) {
      Dolomites sentence in the autumn season text and a small-ship clause on
      the Amalfi & Sicily itinerary (17 words), plus "the Trevi Fountain" in
      place of a duplicated "Fushimi Inari" (1). 3384 since the one-business-day
-     response wording replaced "24 hours" in the closing note (1). */
+     response wording replaced "24 hours" in the closing note (1). 3393 since
+     the Alba fair's past 2026 dates gave way to the 2027 dates and their source
+     (8 words, plus a bracket that now follows a link and counts alone). */
   t("real /destinations/italy/ measures its authored body copy, chrome excluded",
-    bodyWords(italy), 3384);
+    bodyWords(italy), 3393);
   t("real /destinations/italy/ is a country page, so page-length applies",
     crumbTrail(italy).length, 4);
   const africaHub = await readFile(path.join(dist, "destinations", "africa", "index.html"), "utf8");
