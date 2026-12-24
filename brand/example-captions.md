@@ -31,7 +31,7 @@ photo `e-33-okavango-channel-golden.jpg`
 >
 > Botswana's rain falls November through March. The water that fills the delta falls in Angola's highlands, nearly 1,000 km north, and takes months to arrive. Peak flood: June to August, just as the Kalahari around it is at its driest. That's why the animals come to it.
 >
-> Most people book July and August. May and June are worth asking about: camps can run at a third of peak occupancy, mokoro season starts in early June, and big cats move in the cooler hours when you're out on a drive.
+> For a May or June departure, ask each camp which water and land activities it expects to operate. Water levels and available activities vary; no occupancy discount or boat departure is implied.
 >
 > The trade-off: the bush is greener in May, so visibility is lower. If Chobe's elephant herds are the point, go September or October.
 >
@@ -68,15 +68,15 @@ Source: [/travel-journal/maldives-overwater-vs-beach-villa/](https://www.hymtrav
 
 ## 3. Kyoto: April or November
 
-**Template:** layout `stat` · series `When to Go` · stat `12 mo` · eyebrow `Kyoto · Two Seasons` ·
+**Template:** layout `stat` · series `When to Go` · stat `2` · eyebrow `Kyoto · Two Seasons` ·
 headline `April for the bloom. <em>November for the color.</em>` ·
-body `The best ryokan for cherry blossom fill <strong>12 months out</strong>. November books on a normal timeline.`
+body `Compare <strong>2 seasons</strong>; check each ryokan’s booking window and cancellation terms.`
 
 > Book April for the bloom, November for the color, and book them differently.
 >
-> Cherry blossom in Kyoto usually lands in the first week of April. The best ryokan fill 12 months out, and the bloom date moves with the winter's weather, so you're booking a 7-day window a year ahead on a forecast.
+> Cherry blossom in Kyoto usually lands in the first week of April. Bloom timing varies with weather. Check each property’s booking window; a reservation cannot guarantee blossoms.
 >
-> The maples peak in the second half of November. It's busy by Kyoto standards, but it's peak-adjacent rather than peak, so rooms and restaurant tables behave like a normal high-season booking. Several temples light the maples after dark.
+> The maples peak in the second half of November. Autumn is also a popular season; do not assume easier reservations. Several temples light the maples after dark.
 >
 > If the blossom is the whole point, nothing in November replaces it. If you want Kyoto with room to move, November is the better trip.
 >
@@ -90,15 +90,13 @@ Source: [/travel-journal/kyoto-april-vs-november/](https://www.hymtravel.com/tra
 
 ## 4. The Masters: how access actually works
 
-**Template:** layout `stat` · series `Access` · stat `1978` · eyebrow `The Masters · Augusta` ·
-headline `The badge waiting list <em>closed in 1978.</em>` ·
-body `Practice-round badges go by lottery. The application opens each <strong>June</strong> for the following April.`
+**Template:** layout `stat` · series `Access` · stat `2` · eyebrow `The Masters · Augusta` ·
+headline `Plan the travel. <em>Verify admission.</em>` ·
+body `Check the Masters’ official ticket information for <strong>practice and tournament</strong> admission.`
 
-> The waiting list for Masters tournament badges closed in 1978 and hasn't reopened.
+> Separate the trip plan from admission.
 >
-> Augusta National doesn't sell tickets. It issues patron badges. Tournament-round badges (Thursday to Sunday) are held by families who've kept them for decades and change hands through inheritance and private networks.
->
-> Practice rounds, Monday to Wednesday, are a different story. They're allocated by Augusta National's own lottery, and the same application covers a limited number of daily tournament tickets. It opens in June for the following April. It's heavily oversubscribed, but applying every year is a reasonable strategy.
+> Check the Masters’ official ticket information for the current application process and dates. Admission must come through official or authorized channels; HYMT arranges travel, stays and authorized hospitality, without guaranteeing tickets.
 >
 > Practice rounds are a genuinely excellent day at Augusta, and different from tournament days in ways worth knowing. The full guide is linked in bio.
 >
@@ -112,11 +110,11 @@ Source: [/travel-journal/the-masters/](https://www.hymtravel.com/travel-journal/
 
 **Template:** layout `stat` · series `Access` · stat `24` · eyebrow `Formula 1 · 2027 Season` ·
 headline `At a Grand Prix, <em>the seat sets the trip.</em>` ·
-body `The best seats at each circuit commit <strong>6–18 months</strong> out. The hotel follows from the seat.`
+body `Confirm <strong>admission and dates</strong> before building the hotel and transfer plan.`
 
 > At most destinations the hotel sets the trip. At a Grand Prix, the seat does.
 >
-> The 2027 Formula 1 calendar lists 24 races, and each one runs Friday to Sunday: practice, then qualifying, then the race. There are four ways to watch: the Paddock Club, a grandstand, a yacht in Monaco's harbor, or a balcony above the track. The best of each commits 6 to 18 months out.
+> The 2027 Formula 1 calendar lists 24 races, with schedules that vary by event; Las Vegas runs Thursday to Saturday. There are four ways to watch: the Paddock Club, a grandstand, a yacht in Monaco's harbor, or a balcony above the track. Confirm the official sales window and what each package includes.
 >
 > The seat decides what you see, who you share it with, whether lunch is included and how you leave a circuit that tens of thousands of people are leaving at the same time. The rooms follow from it.
 >
@@ -129,3 +127,7 @@ body `The best seats at each circuit commit <strong>6–18 months</strong> out. 
 Source: [/experiences/sports-event-travel/formula-1/](https://www.hymtravel.com/experiences/sports-event-travel/formula-1/). Race dates are from the 2027 calendar published by Formula 1, checked on the site October 3, 2026. Recheck before posting.
 
 *Why not hotel upgrades:* an earlier draft used the hotel-upgrades post. Draft PR #250 removes that post's "24–48 hour pre-arrival meeting" line as unsourced, so it's not used here.
+
+## Closeout source notes — December 15, 2026
+
+Formula 1 calendar and Saturday exception: https://www.formula1.com/en/racing/2027 and https://www.formula1.com/en/racing/2027/las-vegas. Masters: https://www.masters.com/en_US/tickets/index.html did not expose readable text to automated review; historical badge and lottery assertions removed. Botswana occupancy and universal Kyoto booking-window claims removed rather than attributed to HYMT’s own site. Remaining seasonal caption claims require primary-source review before posting.

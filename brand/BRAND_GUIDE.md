@@ -99,11 +99,7 @@ white and cream reading sections.
 | **Gold 700 on White** | 3.43 | **Large text only** (≥24px, or ≥19px bold). Fails for 10–11px eyebrows. |
 | Navy 200 on Cream 50 | 3.67 | Fails for body text. Muted text on light should be Navy 400. |
 
-**Proposed addition [OPEN]:** `--gold-800: #846924`, the same hue darkened to
-5.21:1 on white (4.60 on Cream 100). The sent newsletters and the newsletter
-plan (PR #265) use Gold 700 for 10–11px labels on white, which fails AA. The
-newsletter template keeps Gold 700 so it matches the plan. If you adopt
-Gold 800, it's one find-and-replace of `#a8862e` → `#846924`.
+**Resolved:** use existing Navy 800 (`#0d1b2a`) for small text on white and cream. Historical sent archives remain unchanged. No new gold token is needed.
 
 ### Email neutrals
 
@@ -377,12 +373,9 @@ CA Seller of Travel 2165910-50 · WA 605920581 · FL ST46122
 
 1. **No vector or high-res logo.** Only a 256px PNG exists. Needed for print
    and for large social placements.
-2. **Gold 700 fails AA at small sizes on light.** Proposed `--gold-800:
-   #846924`. Not applied yet, to stay consistent with the newsletter plan.
-3. **Experience claim drift.** The About page and every bio say "twenty
-   years." `CONTENT-STANDARDS.md` § 2 says "thirty years of receipts." Pick one
-   and fix the other — this guide uses twenty.
-4. **Button corners.** Site: square. Email: 8px radius. Pick one.
+2. **Small-text contrast resolved:** the reusable template uses Navy 800 on light backgrounds.
+3. **Experience years pending:** omit numeric years from new reusable copy until Mark confirms them.
+4. **Button corners:** website and email may differ; no release blocker.
 5. **I vs. we.** Homepage mixes "We design journeys" with "Tell me what you're
    after." Fine on the site for now; social and email default to "I."
 6. **Instagram handle is personal** (`@travelwithsoleman`), not branded. Fine —
@@ -394,13 +387,12 @@ CA Seller of Travel 2165910-50 · WA 605920581 · FL ST46122
 8. **"World-class" is banned but live.** CONTENT-STANDARDS bans it; the About
    page and every bio open with "world-class sport." Templates and captions
    avoid it.
-9. **Virtuoso claims on five pages.** D2 says Travel Leaders Network is the
-   only affiliation, but PR #250 found Asia, Caribbean & Mexico, Europe,
-   North America and All-inclusive still claim Virtuoso. Social and email
-   must not repeat it.
+9. **Affiliations:** #251 resolved the five destination/experience claims. Continue using Travel Leaders Network and qualified SELECT wording under D2.
 10. **No mailing address for email.** CAN-SPAM needs a street address or PO
     box in every marketing email; the sent footers say only "Bend, Oregon."
     Open item 1 in the newsletter plan. The template carries a
     `[MAILING ADDRESS]` token so nothing goes out without it.
 11. **Email greys** had sprawled to 12 one-off values; consolidated to 4 in the
    template (§ 2).
+
+Email subjects may ask a concrete reader decision. Website and Instagram headlines remain statements. Templates are examples, not send-ready campaigns; Reach import, inbox and unsubscribe tests remain mandatory. Grace Bay length source: https://www.visittci.com/providenciales/grace-bay-beach (checked December 15, 2026).

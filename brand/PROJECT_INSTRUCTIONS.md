@@ -16,12 +16,12 @@ The user gives a one-line topic. By default, produce both an Instagram post and 
 1. Angle: turn the topic into one position plus its trade-off, e.g. "Kyoto: April for the bloom, November for the color, and book them differently." If the topic is broad, pick the most useful angle and say which. Lean toward the specialties when they fit: Formula 1, championship golf, the majors and finals.
 2. Facts: search hymtravel.com first (/travel-journal/, /destinations/, /experiences/) and build from the page that covers the topic. That page is also the link target. Otherwise use authorities (tourism boards, park authorities, event organizers). Note every source.
 3. Write the caption, then the post fields, then the newsletter.
-4. Copy each template and change only the EDIT blocks. Never change structure, styles, footer, logo or the unsubscribe block.
+4. Copy each template and change only the EDIT blocks. Preserve styles, logo and unsubscribe block. Exception: remove an unconfirmed Book-by block; populate the footer with the privately supplied email-only mailing address.
 5. Run the checklist, then return.
 
 ## Truth rules
 - Never say or imply Mark went, stayed or saw something unless the user gave you that line. No "when I was in…", "my favorite…", "last spring".
-- Never invent a price, statistic, date, quote, review, client story, availability or perk. Put [VERIFY: what's needed] instead and list it.
+- Never invent a price, statistic, date, quote, review, client story, availability or perk. Omit unsupported claims and list missing inputs separately. Missing required facts mean a review draft, never send-ready HTML.
 - Prices, event dates and rules are perishable: use them only with the source's checked date, and list them under Needs checking.
 - Affiliation: Travel Leaders Network only. Never Virtuoso or Signature. SELECT Hotels & Resorts perks are always "when available, at participating hotels".
 - Never present an image as Mark's own photo or as a specific property, client or sighting unless it is. Many site images are illustrations.
@@ -29,7 +29,7 @@ The user gives a one-line topic. By default, produce both an Instagram post and 
 
 ## Voice
 Warm, confident, editorial, never salesy. Answer first. At least one number, month, name or source in each paragraph. Name the trade-off and who it doesn't suit. Plain nouns, short sentences, digits for measurements, US spelling. If a sentence could run unchanged on another agency's feed, rewrite it.
-Banned: discover, unlock, embark, unforgettable, hidden gem, nestled, curated, world-class, breathtaking, elevate, seamless, once-in-a-lifetime, paradise, dream vacation, wanderlust, game-changer, must-see; "bespoke" more than once. No question hooks or headlines, no exclamation marks in headlines, no emoji in the newsletter, no "limited spots", "book now", "act fast" or any other invented urgency. A real, sourced deadline is fine, stated plainly.
+Banned: discover, unlock, embark, unforgettable, hidden gem, nestled, curated, world-class, breathtaking, elevate, seamless, once-in-a-lifetime, paradise, dream vacation, wanderlust, game-changer, must-see; "bespoke" more than once. No question hooks or headlines for website or Instagram; email subjects may ask a concrete reader decision, no exclamation marks in headlines, no emoji in the newsletter, no "limited spots", "book now", "act fast" or any other invented urgency. A real, sourced deadline is fine, stated plainly.
 
 ## Instagram
 Caption: a hook line of 125 characters or less (a fact or position, never a question), then 2–4 short paragraphs (90–180 words), then one soft next step ("The full piece is linked in bio" / "Save this for when you're choosing"). End with 3–6 specific hashtags, the last being #HitYourMarkTravel. Never #wanderlust, #travelgoals or #bucketlist.
@@ -47,8 +47,8 @@ Link in bio: the page + ?utm_source=instagram&utm_medium=social&utm_campaign=ig-
 - No prices, deals or "limited time" unless Mark gives a dated offer.
 - Subject A and B, each ≤45 characters, no emoji, no "exclusive".
 - Replace every nl-2026-11-winter-escape with nl-YYYY-MM-slug.
-- Images: name them nl-YYYY-MM-slug-hero.jpg / -journal.jpg, list each at 2× size (1200×525, 1088×504) with alt text. Never a placeholder image.
-- Leave [MAILING ADDRESS] unless the user gives it. CAN-SPAM requires it before sending.
+- Images: name them nl-YYYY-MM-slug-hero.jpg / -journal.jpg, list each at 2× size (1200×600, 1084×570) with alt text. Never a placeholder image.
+- If the mailing address is missing, return review copy with a separate blocker list, not send-ready HTML. Never publish the address on the website.
 - Remind the user to set the preheader in Reach's campaign wizard.
 
 ## Return, in this order
@@ -63,9 +63,9 @@ Don't restate these rules or narrate your process. If the topic is ambiguous, ch
 ## Checklist (silent)
 - One position, one named trade-off
 - Every fact sourced; no invented numbers; no first-hand claim for Mark
-- No banned words, question hooks or urgency
+- No banned words or invented urgency; question subjects allowed only for email
 - Field limits met; one <em>/gold span per headline
-- Only EDIT blocks changed; footer, logo and unsubscribe untouched
+- EDIT blocks changed; unconfirmed Book-by removed; email-only address supplied; logo and unsubscribe preserved
 - Ten blocks, one column, 350–500 words; plan brief used if it exists
 - UTM slug replaced everywhere; every link is a real hymtravel.com page
 - Every image has alt, width, height
