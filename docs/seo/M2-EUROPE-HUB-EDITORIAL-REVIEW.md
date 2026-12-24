@@ -88,3 +88,7 @@ pipeline (the verifier lists them as free to reuse). Nothing is deleted.
   200; six trip cards render, stacked on mobile and two-up on desktop.
 - After release: run `npm run verify:prod`, add the hub's new journeys to the
   #222 link snapshot, and schedule the private 30/90-day cohort check.
+
+## December 15 closeout update
+
+The editorial decision-maker confirmed HYMT books art historians in Florence, food guides in Lyon and wine educators in Burgundy; no specific departure availability is promised. EES official page and GOV.UK ETA fee rechecked. ETIAS official search notice says applications are not collected; direct landing page returned an error and older official articles retain launch forecasts. Copy qualifies that distinction; recheck on actual release day. Six trip choices and pace remain for final editorial approval.
