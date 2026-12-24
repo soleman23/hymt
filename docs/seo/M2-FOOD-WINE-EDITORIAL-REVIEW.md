@@ -97,3 +97,7 @@ Provenance of all six is outside this review's scope.
   link targets and fragments resolve.
 - After release: add the route-card journeys to the #222 link snapshot and
   schedule the private 30/90-day cohort check.
+
+## December 15 closeout update
+
+Past Alba and Hospices date claims removed from current planning copy; no guessed 2027 dates. Private-club access omitted. Toyosu visitor rules linked to Tokyo Metropolitan Central Wholesale Market. CBP personal-use alcohol guidance rechecked: https://www.help.cbp.gov/s/article/Article-1395?language=en_US. Six route shapes remain for final editorial approval; reservations never guaranteed.
