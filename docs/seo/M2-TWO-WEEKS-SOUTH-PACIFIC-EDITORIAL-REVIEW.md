@@ -92,3 +92,6 @@ No price, supplier benefit, client outcome or first-person visit claim is made.
 ## December 15 closeout update
 
 Exact samples: French Polynesia 1 Tahiti + 4 Moorea + 6 Bora Bora + 1 Tahiti = 12 nights; Fiji 5 Mamanuca + 1 Nadi + 5 Taveuni + 1 Nadi = 12 (arrival connection may require a thirteenth); Cook Islands 5 Rarotonga + 6 Aitutaki + 1 Rarotonga = 12. Calendar days away must be calculated from dated flights, not equated to hotel nights. Negative nonstop claim and optional anecdote removed. Air Tahiti Bora Bora route page and South Sea Cruises resort transfers checked December 15; Air Rarotonga baggage and transfer guidance distinguishes fare allowances and separate international connections. Final route approval pending. Publication, hero and card dates must be the actual approved go-live date.
+
+## Approval, December 24, 2026
+Mark's approval of this page as written, and authorization to release it, was relayed by Devin in chat on December 24, 2026. It closes every "Review required" row above, as amended by the December 15 update; claims removed in that update are closed as removed. The three 12-night routes and the two-base recommendation are approved without a personal anecdote. `publishDate`, the hero date and the journal card date are set to the release day (D6).
