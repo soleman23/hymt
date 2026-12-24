@@ -101,3 +101,6 @@ Provenance of all six is outside this review's scope.
 ## December 15 closeout update
 
 Past Alba and Hospices date claims removed from current planning copy; no guessed 2027 dates. Private-club access omitted. Toyosu visitor rules linked to Tokyo Metropolitan Central Wholesale Market. CBP personal-use alcohol guidance rechecked: https://www.help.cbp.gov/s/article/Article-1395?language=en_US. Six route shapes remain for final editorial approval; reservations never guaranteed.
+
+## Approval, December 24, 2026
+Mark's approval of this page as written, and authorization to release it, was relayed by Devin in chat on December 24, 2026. It closes every "Review required" row above, as amended by the December 15 update; claims removed in that update are closed as removed. The six route sketches and the reservations wording are approved.
