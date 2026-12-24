@@ -5,9 +5,7 @@ calendar and reasoning are in `newsletter-plan-2026-27.md`.
 
 ## How to use it
 
-1. Open the HYM Email Newsletter project in Claude Design. (Standalone Claude
-   Design closes by December 14, 2026. From then on, use Claude Design inside
-   Claude and attach `2026-09-new-website-announcement.html` as the base.)
+1. Open a Claude Project and attach the knowledge files listed in [the December handoff](DECEMBER-HANDOFF.md). This workflow uses text prompts and HTML export; it assumes no Design-specific feature or migration date.
 2. Paste **Part 1, the master prompt**, once at the start of each session.
 3. Paste **one month's brief from Part 3**.
 4. Review it against the checklist in Part 4. Ask for changes in plain words,
@@ -56,7 +54,7 @@ BLOCKS, IN ORDER
 
 BRAND
 Navy #0d1b2a (header, hero band, footer), deep navy #080f1a, slate #243d5c,
-gold #C9A84C (buttons, rules, eyebrows), dark gold #a8862e (gold text on white),
+gold #C9A84C (buttons, rules, eyebrows), navy #0d1b2a (small text on white or cream),
 cream #f5f0e8 (callout backgrounds), page background #e5ddd0, white content
 column, body text #0d1b2a, muted #a8b8c8 on navy. Font: 'Helvetica Neue',
 Helvetica, Arial, sans-serif only. Eyebrows: 10–11px, uppercase,
@@ -79,7 +77,7 @@ HOSTINGER REACH TECHNICAL RULES (non-negotiable; Reach breaks anything else)
 - Every hymtravel.com link ends with
   ?utm_source=reach&utm_medium=email&utm_campaign=<campaign from the brief>
 - Keep the hidden preheader <div> at the top with the brief's preheader text.
-- No placeholder text anywhere. If something is missing, stop and ask.
+- Missing facts produce a clearly labeled review draft and a separate missing-input list, never send-ready HTML. Omit an unconfirmed Book-by block. Never export unresolved verification or mailing-address tokens as send-ready copy.
 
 VOICE
 Mark writes in first person as an ADVISOR. He never claims to have taken a trip,
@@ -158,7 +156,7 @@ want the beach plus something to explore.
 → https://www.hymtravel.com/destinations/riviera-maya-los-cabos/
 
 3. Turks & Caicos: the beach, and nothing to prove.
-Grace Bay is twelve uninterrupted miles of white sand, and the water really is
+Grace Bay has a little over three miles of white sand, and the water really is
 that color. It's the best fit for families and villa stays, and winter is whale
 season. The quieter outer cays are there if you want a few days of nothing.
 Choose it if the beach is the whole point.
@@ -194,15 +192,15 @@ this along. I'm glad to help anyone you'd send my way.
 
 IMAGES
 nl-2026-11-winter-escape-hero.jpg (calm turquoise water and white sand, no
-people facing camera, 1200×525)
+people facing camera, 1200×600)
 nl-2026-11-winter-escape-journal.jpg (Caribbean coastline or resort beach,
-1088×504)
+1084×570)
 ```
 
 ### December 2026: one trip, three generations (next planned issue)
 
 ```
-MONTH: December 2026   CAMPAIGN: nl-2026-12-three-generations   SEND: Thu Dec 3, 2026
+MONTH: December 2026   CAMPAIGN: nl-2026-12-three-generations   SEND: pending; December 3 missed, still unsent December 15
 SUBJECT: A family trip worth talking about together
 PREHEADER: Bring these to dinner this month. Travel in 2028.
 HERO: Eyebrow "FOR THE HOLIDAY TABLE". Headline "One Trip. Three Generations.
@@ -225,7 +223,7 @@ MARK'S TAKE: The trip that works plans one thing a day together and leaves the
 KEEP READING: In Defense of Slow Travel → /travel-journal/in-defense-of-slow-travel/
 P.S.: A thank-you to past clients for 2026, two sentences, warm and not salesy.
 IMAGES: nl-2026-12-three-generations-hero.jpg (family walking on a beach or
-  terrace seen from behind, 1200×525); -journal.jpg (1088×504)
+  terrace seen from behind, 1200×600); -journal.jpg (1084×570)
 ```
 
 ### January 2027: your first safari
@@ -253,7 +251,7 @@ MARK'S TAKE: People ask "which country?" first. The better first question is
 KEEP READING: Safari Planning: 12 Questions → /travel-journal/safari-planning-12-questions/
   (Optional second text link: The African Safari Calendar →
   /travel-journal/african-safari-calendar/)
-IMAGES: -hero.jpg (wildlife at golden hour, no tourists, 1200×525); -journal.jpg
+IMAGES: -hero.jpg (wildlife at golden hour, no tourists, 1200×600); -journal.jpg
 ```
 
 ### February 2027: the anniversary trip that feels like yours
@@ -279,7 +277,7 @@ MARK'S TAKE: The detail people remember is almost never the room category. It's
   the one thing that was planned just for them.
 KEEP READING: Maldives: Overwater or Beach? → /travel-journal/maldives-overwater-vs-beach-villa/
 P.S.: Referral line.
-IMAGES: -hero.jpg (private terrace or overwater deck for two, 1200×525); -journal.jpg
+IMAGES: -hero.jpg (private terrace or overwater deck for two, 1200×600); -journal.jpg
 ```
 
 ### March 2027: adventure without an endurance test
@@ -303,7 +301,7 @@ BOOK-BY (draft): "Patagonia's 2027–28 season runs roughly November–March:
 MARK'S TAKE: A good guide matters more than the trail. They set the pace to the
   group, not the group to the pace.
 KEEP READING: The Private Guide Advantage → /travel-journal/private-guide-advantage/
-IMAGES: -hero.jpg (hiker from behind on a wide mountain trail, 1200×525); -journal.jpg
+IMAGES: -hero.jpg (hiker from behind on a wide mountain trail, 1200×600); -journal.jpg
 ```
 
 ### April 2027: a European trip with fewer hotel changes
@@ -325,7 +323,7 @@ MARK'S TAKE: The most common Europe mistake is five cities in ten days. Two
 KEEP READING: The European Grand Tour Mistake → /travel-journal/european-grand-tour-mistake/
   (Optional second text link: The Mediterranean in October →
   /travel-journal/mediterranean-october/)
-IMAGES: -hero.jpg (hill town or vineyard in soft autumn light, 1200×525); -journal.jpg
+IMAGES: -hero.jpg (hill town or vineyard in soft autumn light, 1200×600); -journal.jpg
 ```
 
 ### May 2027: build a wine-country trip around the table
@@ -350,7 +348,7 @@ MARK'S TAKE: Three tastings a day is the ceiling. The best days have two, a long
   lunch and a nap.
 KEEP READING: The Willamette Valley Route → /travel-journal/willamette-valley-winery-route/
 P.S.: Referral line.
-IMAGES: -hero.jpg (long table set in a vineyard, 1200×525); -journal.jpg
+IMAGES: -hero.jpg (long table set in a vineyard, 1200×600); -journal.jpg
 ```
 
 ### June 2027: river cruise or ocean cruise?
@@ -372,7 +370,7 @@ BOOK-BY (draft): "Spring and fall 2028 river sailings: the best cabin categories
 MARK'S TAKE: Pick the itinerary first and the cruise line second. The ports are
   the trip.
 KEEP READING: The Case for Shoulder Season → /travel-journal/the-case-for-shoulder-season/
-IMAGES: -hero.jpg (river ship moored at a historic town, 1200×525); -journal.jpg
+IMAGES: -hero.jpg (river ship moored at a historic town, 1200×600); -journal.jpg
 ```
 
 ### July 2027: what "all-inclusive" should mean for your trip
@@ -394,7 +392,7 @@ BOOK-BY (draft): "Christmas–New Year's 2027: book by the end of summer." Why:
 MARK'S TAKE: "All-inclusive" means very different things at different resorts.
   The questions above find the difference before you arrive, not after.
 KEEP READING: What Hotel Descriptions Actually Mean → /travel-journal/what-hotel-descriptions-actually-mean/
-IMAGES: -hero.jpg (quiet adults' pool or beach cabana, 1200×525); -journal.jpg
+IMAGES: -hero.jpg (quiet adults' pool or beach cabana, 1200×600); -journal.jpg
 ```
 
 ### August 2027: turn a bucket-list sporting event into a proper trip
@@ -421,7 +419,7 @@ MARK'S TAKE: The event is one day. The trip is the five days around it. Plan
 KEEP READING: The Masters at Augusta National → /travel-journal/the-masters/
 P.S.: Referral line.
 IMAGES: -hero.jpg (stadium or course atmosphere with no logos or trademarks,
-  1200×525); -journal.jpg
+  1200×600); -journal.jpg
 ```
 
 ### September 2027: cherry blossoms or autumn leaves? (new)
@@ -429,18 +427,17 @@ IMAGES: -hero.jpg (stadium or course atmosphere with no logos or trademarks,
 ```
 MONTH: September 2027   CAMPAIGN: nl-2027-09-japan-seasons   SEND: Thu Sep 9, 2027
 SUBJECT: Cherry blossoms or autumn leaves?
-PREHEADER: The best ryokan for April 2028 book about now.
+PREHEADER: April 2028 is about seven months away; start checking your options.
 HERO: Eyebrow "JAPAN 2028". Headline "Cherry Blossoms or Autumn Leaves?".
   Button → /destinations/japan/
 FEATURE: three items: April (cherry blossom: the famous one, the crowds, the
   booking pressure), November (autumn foliage: quieter and nearly as fine), and
   how to choose (crowds, weather, what else is on the route).
-BOOK-BY: "April 2028: the best ryokan book about twelve months out, which means
-  now." (Source: Kyoto in April vs. November.)
+BOOK-BY (draft): "April 2028 is about seven months away. Check each property’s booking window and availability now." No universal twelve-month booking claim.
 MARK'S TAKE: If the dates are flexible, November is the better-kept secret. If
   it has to be cherry blossom, decide this month.
 KEEP READING: Kyoto in April vs. November → /travel-journal/kyoto-april-vs-november/
-IMAGES: -hero.jpg (Kyoto temple with seasonal color, no crowds, 1200×525); -journal.jpg
+IMAGES: -hero.jpg (Kyoto temple with seasonal color, no crowds, 1200×600); -journal.jpg
 ```
 
 ### October 2027: your 2028 travel calendar (new)
@@ -463,7 +460,7 @@ MARK'S TAKE: Thank you, and ask: "What should I write about next year? Reply
   with one word." Their replies become next year's plan.
 KEEP READING: The Case for Shoulder Season → /travel-journal/the-case-for-shoulder-season/
 P.S.: Thank-you plus referral.
-IMAGES: -hero.jpg (open planner or map with travel details, warm light, 1200×525); -journal.jpg
+IMAGES: -hero.jpg (open planner or map with travel details, warm light, 1200×600); -journal.jpg
 ```
 
 ---
@@ -481,3 +478,5 @@ IMAGES: -hero.jpg (open planner or map with travel details, warm light, 1200×52
       placeholders.
 - [ ] The subject and preheader match the brief. Set the preheader in the Reach
       wizard too.
+
+Grace Bay correction source: [Visit Turks and Caicos Islands](https://www.visittci.com/providenciales/grace-bay-beach). The sent November HTML archive is preserved. Email subjects may ask concrete questions; website and social headlines use direct statements.

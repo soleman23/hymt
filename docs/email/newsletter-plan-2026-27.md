@@ -7,13 +7,13 @@ holds the prompts you paste into Claude Design to produce each finished email.
 Written 2026-10-25, working from the ten-month plan Mark emailed (November 2026 to
 August 2027) and adding September and October 2027.
 
-## Status as of 2026-11-26
+## Status as of 2026-12-15
 
 - **November 2026 is done.** The Winter Escape email is archived as sent to
   Reach in [`2026-11-winter-escape.html`](2026-11-winter-escape.html). Its
   footer still reads only "Bend, Oregon", so open item 1 below is still open.
 - **December 2026 is the next planned issue:** "One trip. Three generations.
-  Everyone considered.", scheduled for Thu Dec 3, 2026. Its brief is in
+  Everyone considered.", unsent. The planned December 3 date was missed; the target is within the week of December 15, pending send gates. Record the actual date only after sending. Its brief is in
   `claude-design-kit.md` under "December 2026".
 - **The site's signup wording is unchanged** and is a separate decision for
   Mark (open item 2).
@@ -58,8 +58,8 @@ August 2027) and adding September and October 2027.
 7. **September and October are new.**
    - **September 2027 is Japan.** Asia was the plan's biggest gap. *Kyoto in
      April vs. November* already says cherry-blossom season books the best
-     ryokan twelve months out, so a September 2027 send lands exactly a year
-     before.
+     ryokan early. September 2027 is about seven months before April 2028;
+     check individual properties rather than promising availability.
    - **October 2027 is "Your 2028 travel calendar: what to book when."** It
      marks the newsletter's first year, recaps the year's topics in one
      scannable list and asks readers what they want next year. That reply
@@ -73,7 +73,7 @@ August 2027) and adding September and October 2027.
 | Send | Topic | Subject (A) | Subject (B, to A/B test) | Preheader | Primary link | Journal link | P.S. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Thu Nov 5, 2026 ([archived](2026-11-winter-escape.html)) | Your winter escape, matched to you | What should your winter escape feel like? | Cabos, Riviera Maya or Turks & Caicos? | Three very different beaches. One question decides it. | /destinations/caribbean-mexico/ | /travel-journal/caribbean-mexico-destination-guide/ | Referral |
-| Thu Dec 3, 2026 (**next planned issue**) | One trip. Three generations. Everyone considered. | A family trip worth talking about together | Six questions for the holiday table | Bring these to dinner this month. Travel in 2028. | /experiences/multigenerational-travel/ | /travel-journal/in-defense-of-slow-travel/ | Year-end thank-you |
+| December 2026 (**unsent; date pending**) | One trip. Three generations. Everyone considered. | A family trip worth talking about together | Six questions for the holiday table | Bring these to dinner this month. Travel in 2028. | /experiences/multigenerational-travel/ | /travel-journal/in-defense-of-slow-travel/ | Year-end thank-you |
 | Thu Jan 7, 2027 | Your first safari: start with the experience, not the country | What kind of safari is right for you? | Your first safari starts with one question | Before Kenya vs. Botswana: what do you want to see? | /destinations/africa/ | /travel-journal/safari-planning-12-questions/ | — |
 | Thu Feb 4, 2027 | The anniversary trip that feels like yours | More than a dinner reservation | One base or three stops? | Planning a milestone for late 2027 or 2028. | /experiences/romance-celebration-travel/ | /travel-journal/maldives-overwater-vs-beach-villa/ | Referral |
 | Thu Mar 4, 2027 | Adventure without an endurance test | You don't have to summit anything | Guided hiking, comfortable beds | Patagonia, Galápagos and the Dolomites at your pace. | /experiences/adventure-active-travel/ | /travel-journal/private-guide-advantage/ | — |
@@ -82,7 +82,7 @@ August 2027) and adding September and October 2027.
 | Thu Jun 3, 2027 | River cruise or ocean cruise? Start with the day ashore | Choose the cruise by the days you want | River or ocean? Start ashore. | Ports, ship feel, cabins: what actually decides it. | /experiences/cruises/ | /travel-journal/the-case-for-shoulder-season/ | — |
 | Thu Jul 8, 2027 | What "all-inclusive" should mean for your trip | Before you book the all-inclusive | The all-inclusive checklist | Eight things to check before you book winter 2027–28. | /experiences/all-inclusive-vacations/ | /travel-journal/what-hotel-descriptions-actually-mean/ | — |
 | Thu Aug 5, 2027 | Turn a bucket-list sporting event into a proper trip | Build the trip around the event | LA28, the Masters, the Derby | The tickets are the easy part. The days around them aren't. | /experiences/sports-event-travel/ | /travel-journal/the-masters/ | Referral |
-| Thu Sep 9, 2027 | Japan: cherry blossoms or autumn leaves? | Cherry blossoms or autumn leaves? | Kyoto in April or November? | The best ryokan for April 2028 book about now. | /destinations/japan/ | /travel-journal/kyoto-april-vs-november/ | — |
+| Thu Sep 9, 2027 | Japan: cherry blossoms or autumn leaves? | Cherry blossoms or autumn leaves? | Kyoto in April or November? | April 2028 is seven months away: check booking windows. | /destinations/japan/ | /travel-journal/kyoto-april-vs-november/ | — |
 | Thu Oct 7, 2027 | Your 2028 travel calendar: what to book when | What to book now for 2028 | One year of notes, one calendar | Safari, polar, Japan, holidays: the book-by dates. | /plan-your-trip/ | /travel-journal/the-case-for-shoulder-season/ | Thank-you plus "what should I write about next year?" |
 
 Notes on the calendar:
@@ -186,12 +186,12 @@ email produced each Plan Your Trip submission.
 Open rate is unreliable because Apple Mail Privacy Protection pre-opens
 emails. Track these four instead:
 
-1. **Click rate.** Healthy is 2–5% for a small list of past clients.
+1. **Click rate.** Proposed internal target: 2–5%; not an industry benchmark.
 2. **Replies.** Count them by hand. This is the number that matters most.
 3. **Plan Your Trip submissions** with `utm_source=reach` (from GA4).
-4. **Unsubscribes.** More than 0.5% on one send means that topic missed.
+4. **Unsubscribes.** Proposed internal review trigger: above 0.5%; investigate causes without assuming the topic caused it.
 
-## Open items (as of 2026-11-26; need an answer before the December 3 send)
+## Open items (as of 2026-12-15; send gates remain open)
 
 1. **A physical mailing address in the footer.** The US CAN-SPAM Act requires a
    valid postal address (a street address, PO box or registered private mailbox)
@@ -213,7 +213,8 @@ emails. Track these four instead:
    includes automations, a one-time welcome email ("what to expect, and reply
    anytime") should go to every new subscriber. It can be written in the same
    format.
-5. **Standalone Claude Design (claude.ai/design) closes by December 14, 2026.**
-   The design tools move into Claude itself. November and December can be built
-   in the current project. From January on, build in Claude using the same kit,
-   which is another reason to keep step 7 above.
+5. **Authoring workflow.** Use a Claude Project with the attached knowledge files and master prompt. No Design-specific shutdown or migration date is assumed. Export HTML as a file and validate it in Reach before sending.
+
+## Channel rule
+
+Question-style email subjects are allowed when they name a concrete reader decision. Website and social headlines use direct statements. Cadence is proposed, not approved; keep site signup wording unchanged. The email mailing address must never be added to the public website.
