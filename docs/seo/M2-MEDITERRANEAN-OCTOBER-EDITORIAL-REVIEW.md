@@ -83,3 +83,6 @@ No image added or changed. The existing hero
 ## December 15 closeout update
 
 Neutralized unconfirmed personal recommendations. Removed aggregator ferry frequencies and precise olive-harvest timing; 2026 fair examples explicitly historical. Rechecked MGM Antalya 1930–2025 (October mean daily maximum 26.6°C), AEMET Palma Airport B278 1981–2010 (23.9°C), and DHMZ Dubrovnik now 1961–2025 (October rainfall 124.5 mm). Station records are not regional forecasts. Preserve publication date; set modifiedDate at approved release. Two sample ten-night routes remain for final approval.
+
+## Approval, December 24, 2026
+Mark's approval of this page as written, and authorization to release it, was relayed by Devin in chat on December 24, 2026. It closes every "Review required" row above, as amended by the December 15 update; claims removed in that update are closed as removed. The two sample ten-night routes are approved. `modifiedDate` is set to the release date.
