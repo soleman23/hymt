@@ -79,3 +79,7 @@ No image added or changed. The existing hero
   body H2s, no horizontal overflow, no console errors, all seven internal link
   targets return 200; the table stacks with inline "Early/Late" labels.
 - The private GSC page cohort check at 30/90 days remains to schedule after release.
+
+## December 15 closeout update
+
+Neutralized unconfirmed personal recommendations. Removed aggregator ferry frequencies and precise olive-harvest timing; 2026 fair examples explicitly historical. Rechecked MGM Antalya 1930–2025 (October mean daily maximum 26.6°C), AEMET Palma Airport B278 1981–2010 (23.9°C), and DHMZ Dubrovnik now 1961–2025 (October rainfall 124.5 mm). Station records are not regional forecasts. Preserve publication date; set modifiedDate at approved release. Two sample ten-night routes remain for final approval.
