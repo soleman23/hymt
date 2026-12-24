@@ -87,3 +87,6 @@ Virtuoso/Signature claim.
 ## December 15 closeout update
 
 D2 already permits sourced, qualified SELECT descriptions; #251 resolved the five affiliation claims. The editorial decision-maker confirmed that clients receive applicable program and benefit details before payment. Arrival-time and follower-count opinions and the unsupported opening anecdote were removed. Marriott section 4 and the dated Internova March 2, 2023 announcement were rechecked on December 15. The latter remains explicitly historical, not proof of any specific rate eligibility. Preserve publication date; set modifiedDate to the actual approved release date.
+
+## Approval, December 24, 2026
+Mark's approval of this page as written, and authorization to release it, was relayed by Devin in chat on December 24, 2026. It closes every "Review required" row above, as amended by the December 15 update; claims removed in that update are closed as removed. `modifiedDate` is set to the release date.
