@@ -105,28 +105,29 @@ Past Alba and Hospices date claims removed from current planning copy; no guesse
 ## Approval, December 24, 2026
 Mark's approval of this page as written, and authorization to release it, was relayed by Devin in chat on December 24, 2026. It closes every "Review required" row above, as amended by the December 15 update; claims removed in that update are closed as removed. The six route sketches and the reservations wording are approved.
 
-## Access-claim follow-up, December 24, 2026 (approval pending)
+## Access-claim follow-up, December 24, 2026 (approved)
 
 Checking #216 against the live page found access claims that predate the
 refresh and were missing from the claim log above. The December 24 approval
-covered the page as written then. **It does not cover the wording below, which
-needs Mark's approval before release.**
+covered the page as written then, not the wording below. Mark's approval of
+this wording, and authorization to release it, was relayed by Devin in chat
+later on December 24, 2026.
 
 | Section | Removed or changed | New wording rests on | Decision |
 | --- | --- | --- | --- |
-| FAQ, best time | "estate access is broader" at harvest. It contradicted the Burgundy route card | No official source found either way; readers are told to confirm each estate | Review required |
-| Burgundy route card | "some do not host then" (unsourced) | Same: ask each domaine for the travel dates | Review required |
-| What Every Trip Includes, intro | "access is built through relationships, not bookings" | HYMT process: visits requested early and confirmed per trip | Review required |
-| Producer Visits (was Producer Access) | Producers that "don't appear in travel guides and don't advertise to tourists"; "a Burgundy domaine during harvest" | HYMT process: by appointment, contents confirmed before travel, alternative suggested | Review required |
-| Market Guidance | "Every great food city" has a trade market and "we send clients to the first one" | [Tokyo Metropolitan Central Wholesale Market](https://www.shijou.metro.tokyo.lg.jp/ja/info/0/kenngaku/kenngaku2): auction viewing by advance application and lottery (page updated December 2, 2026; checked December 24) | Review required |
-| Tokyo route card | Tuna auction shown without the lottery condition | Same source | Review required |
-| France card | "a cellar dinner with a négociant"; "auction" in place of the wine weekend | Matches the Burgundy card's admission note | Review required |
-| Season notes | Harvest as "the one time of year" for a domaine visit; shoulder season "frequently offers better producer access" | Editorial, no access claim | Review required |
-| FAQ, winery visit or estate experience | Estate experiences "often" include a private meal and "require relationships" | HYMT process: varies by producer, confirmed before commitment | Review required |
+| FAQ, best time | "estate access is broader" at harvest. It contradicted the Burgundy route card | No official source found either way; readers are told to confirm each estate | Approved 2026-12-24 |
+| Burgundy route card | "some do not host then" (unsourced) | Same: ask each domaine for the travel dates | Approved 2026-12-24 |
+| What Every Trip Includes, intro | "access is built through relationships, not bookings" | HYMT process: visits requested early and confirmed per trip | Approved 2026-12-24 |
+| Producer Visits (was Producer Access) | Producers that "don't appear in travel guides and don't advertise to tourists"; "a Burgundy domaine during harvest" | HYMT process: by appointment, contents confirmed before travel, alternative suggested | Approved 2026-12-24 |
+| Market Guidance | "Every great food city" has a trade market and "we send clients to the first one" | [Tokyo Metropolitan Central Wholesale Market](https://www.shijou.metro.tokyo.lg.jp/ja/info/0/kenngaku/kenngaku2): auction viewing by advance application and lottery (page updated December 2, 2026; checked December 24) | Approved 2026-12-24 |
+| Tokyo route card | Tuna auction shown without the lottery condition | Same source | Approved 2026-12-24 |
+| France card | "a cellar dinner with a négociant"; "auction" in place of the wine weekend | Matches the Burgundy card's admission note | Approved 2026-12-24 |
+| Season notes | Harvest as "the one time of year" for a domaine visit; shoulder season "frequently offers better producer access" | Editorial, no access claim | Approved 2026-12-24 |
+| FAQ, winery visit or estate experience | Estate experiences "often" include a private meal and "require relationships" | HYMT process: varies by producer, confirmed before commitment | Approved 2026-12-24 |
 
 Checked on December 24 without finding a visitor rule for harvest: the
 Bourgogne wine board (English and French sites) and Beaune Tourisme.
 
-Not changed; Mark to confirm as his own practice: the Culinary Guides
+Not changed; confirmed by Mark in the same approval as HYMT practice: the Culinary Guides
 description (trained cooks, food historians, sommeliers) and the statement
 that advisor relationships help most with estate visits and hard-to-get tables.
