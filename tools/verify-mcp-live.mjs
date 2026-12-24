@@ -1,19 +1,18 @@
 import assert from "node:assert/strict";
+import { readLive, runPhase, liveExitCode } from "./live-check.mjs";
 
 const ORIGIN = "https://hymt-public-mcp.onrender.com";
 const SITE = "https://www.hymtravel.com";
 const MODERN = "2026-07-28";
 const LEGACY = "2025-11-25";
 const CHECK_SITE = process.argv.includes("--site");
-const RETRIES = process.argv.includes("--retry") ? 24 : 1;
-const delay = ms => new Promise(resolve => setTimeout(resolve, ms));
+const retry = process.argv.includes("--retry");
 
 async function request(url, init = {}) {
-  const response = await fetch(url, { ...init, signal: AbortSignal.timeout(15000), redirect: "manual" });
-  const body = await response.text();
+  const { response, body } = await readLive(url, { ...init, redirect: "manual" }, 15000);
   let json;
   try { json = JSON.parse(body); }
-  catch { throw new Error(url + " returned non-JSON, status=" + response.status + ", sample=" + body.slice(0, 180)); }
+  catch { throw new Error(url + " returned non-JSON, status=" + response.status); }
   return { response, json };
 }
 async function getJson(path, expectedType) {
@@ -76,20 +75,21 @@ async function verify() {
   assert.equal(unsupported.response.status, 405);
   console.log("PASS Render health, Server Card, AI Catalog, legacy + modern MCP, both tools, negative cases.");
 
-  if (CHECK_SITE) {
-    const siteCatalog = await getJson(SITE + "/.well-known/ai-catalog.json", /json/i);
-    assert(siteCatalog.entries?.some(entry => entry.url === ORIGIN + "/mcp/server-card"));
-    const siteCard = await getJson(SITE + "/.well-known/mcp/server-card.json", /json/i);
-    assert.deepEqual(siteCard, card, "website discovery card must match live MCP endpoint");
-    console.log("PASS production website discovery catalog + Server Card.");
-  }
+  return card;
 }
 
-for (let attempt = 1; attempt <= RETRIES; attempt++) {
-  try { await verify(); process.exit(0); }
-  catch (err) {
-    console.error("Attempt " + attempt + "/" + RETRIES + ": " + err.message);
-    if (attempt === RETRIES) process.exit(1);
-    await delay(15000);
-  }
+async function verifySite(card) {
+  const siteCatalog = await getJson(SITE + "/.well-known/ai-catalog.json", /json/i);
+  assert(siteCatalog.entries?.some(entry => entry.url === ORIGIN + "/mcp/server-card"));
+  const siteCard = await getJson(SITE + "/.well-known/mcp/server-card.json", /json/i);
+  assert.deepEqual(siteCard, card, "website discovery card must match live MCP endpoint");
+  console.log("PASS production website discovery catalog + Server Card.");
+}
+
+try {
+  const card = await runPhase("Render MCP", verify, retry);
+  if (CHECK_SITE) await runPhase("website discovery", () => verifySite(card), retry);
+} catch (error) {
+  console.error(error);
+  process.exitCode = liveExitCode(error);
 }

@@ -12,13 +12,27 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  verify:
+  probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 15
+    outputs:
+      retry: ${{ steps.check.outputs.retry }}
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
         with:
           node-version: 24.16.0
-      - name: Verify live agent endpoints after Hostinger deployment
+      - id: check
+        run: bash .github/live-probe.sh tools/verify-agent-live.mjs --retry
+  verify:
+    needs: probe
+    if: needs.probe.outputs.retry == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24.16.0
+      - name: Repeat full verification on a fresh runner
         run: node tools/verify-agent-live.mjs --retry

@@ -28,3 +28,11 @@ Test explore_hymt_travel(topic=destinations) in a WebMCP-enabled Chromium browse
 ## MCP Server Card (not yet appropriate)
 
 Do not create /.well-known/mcp/server-card.json with a fictitious endpoint. This static site currently has no remotely callable MCP protocol server. SEP-1649 was superseded by SEP-2127, which describes domain discovery through /.well-known/ai-catalog.json and metadata for an actual working MCP endpoint. Implement and test a separately hosted read-only Streamable HTTP server (initialize, tools/list, tools/call, error handling, rate limiting and access policy) first, then publish a truthful server card and catalog. WebMCP is not a backend MCP server.
+
+## Diagnosing live checks
+
+Run `node tools/verify-agent-live.mjs` and `node tools/verify-mcp-live.mjs --site` for one pass. The latter verifies Render first and then compares the website discovery documents against the live service. Pull requests check Render only.
+
+With `--retry`, a recognized network error or HTTP 502, 503 or 504 retries the affected phase after 5 seconds and then 15 seconds. The agent phase always restarts the alternating format sequence. Failed assertions, bad JSON, TLS validation errors and unexpected statuses such as 403 or 404 fail immediately. No check skips an endpoint to recover.
+
+If every attempt in a failed phase had a transport error, the script exits 75. Only the first GitHub job converts that code into a warning and a request for a fresh runner. The second job runs the entire check directly. Any nonzero exit there fails the workflow. A fresh runner does not guarantee a different network route. Compare the URL, error code and elapsed time in both jobs before attributing an outage to the host. A run marked cancelled after another push provides no verdict.
